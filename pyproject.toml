@@ -1,0 +1,23 @@
+[build-system]
+requires = ["maturin>=1.7,<2.0"]
+build-backend = "maturin"
+
+[project]
+name = "civ6-headless"
+version = "0.1.0"
+description = "Data-driven headless Civilization VI engine (Rust + PyO3)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+
+[project.urls]
+Repository = "https://github.com/zhangfeiyang/civ6-headless"
+
+[project.scripts]
+civ6-headless-cli = "civ6_headless.cli:main"
+
+[tool.maturin]
+python-source = "python"
+module-name = "civ6_headless._native"
+features = ["python"]
+bindings = "pyo3"
