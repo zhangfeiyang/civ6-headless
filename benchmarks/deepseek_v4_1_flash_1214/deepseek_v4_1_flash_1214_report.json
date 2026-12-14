@@ -1,0 +1,388 @@
+{
+  "config": {
+    "map_width": 44,
+    "map_height": 28,
+    "wrap_horizontal": true,
+    "seed": 42,
+    "game_speed": "GAMESPEED_STANDARD",
+    "difficulty": "DIFFICULTY_PRINCE",
+    "max_turns": 150,
+    "enable_barbarians": true,
+    "enable_disasters": true,
+    "num_city_states": 4,
+    "enable_barbarian_clans": true,
+    "enable_monopolies": true,
+    "enable_zombies": true,
+    "players": [
+      {
+        "civ_type": "CIVILIZATION_BABYLON_STK",
+        "leader_type": "LEADER_HAMMURABI",
+        "is_human": true
+      },
+      {
+        "civ_type": "CIVILIZATION_ROME",
+        "leader_type": "LEADER_TRAJAN",
+        "is_human": false
+      },
+      {
+        "civ_type": "CIVILIZATION_GREECE",
+        "leader_type": "LEADER_PERICLES",
+        "is_human": false
+      },
+      {
+        "civ_type": "CIVILIZATION_EGYPT",
+        "leader_type": "LEADER_CLEOPATRA",
+        "is_human": false
+      }
+    ]
+  },
+  "seeds": [
+    1001,
+    1002,
+    1003,
+    1004,
+    1005
+  ],
+  "decision_interval": 6,
+  "summaries": [
+    {
+      "contender": "DeepSeek-V4.1-Flash",
+      "provider": "openai_compat",
+      "model": "deepseek-flash",
+      "games": 5,
+      "wins": 3,
+      "win_rate_pct": 60.0,
+      "avg_rank": 1.6,
+      "avg_score": 241.0,
+      "avg_score_diff": 8.8,
+      "avg_cities": 4.2,
+      "avg_techs": 19.6,
+      "avg_eurekas": 7.0,
+      "avg_science": 23.2,
+      "avg_military": 135.0,
+      "avg_suzerain": 0.4,
+      "avg_zombies_killed": 2.4,
+      "total_llm_calls": 146,
+      "total_llm_errors": 0,
+      "avg_valid_json_pct": 60.7,
+      "total_actions_attempted": 553,
+      "avg_latency_ms": 28936.3,
+      "avg_action_success_pct": 90.8,
+      "total_prompt_tokens": 439864,
+      "total_completion_tokens": 837263,
+      "wall_sec": 896.0
+    }
+  ],
+  "matches": [
+    {
+      "contender": "DeepSeek-V4.1-Flash",
+      "model": "deepseek-flash",
+      "seed": 1001,
+      "turns_played": 150,
+      "won": true,
+      "victory_type": "SCORE",
+      "winner": 0,
+      "rank": 1,
+      "my_score": 281,
+      "score_diff_vs_top_rival": 64,
+      "cities": 5,
+      "population": 29,
+      "techs": 21,
+      "civics": 15,
+      "eurekas": 9,
+      "science": 27.7,
+      "military_strength": 165,
+      "suzerain_of": 1,
+      "zombies_killed": 0,
+      "llm_calls": 29,
+      "llm_errors": 0,
+      "valid_json_pct": 58.6,
+      "actions_attempted": 121,
+      "avg_latency_ms": 29697.8,
+      "action_success_pct": 81.8,
+      "prompt_tokens": 92120,
+      "completion_tokens": 165289,
+      "elapsed_sec": 862.67,
+      "sample_plans": [
+        {
+          "turn": 1,
+          "focus": "SCIENCE",
+          "posture": "BALANCED",
+          "reasoning": "Turn 1 Babylon: settle immediately, prioritize early Eurekas via Mining/Pottery path, and adopt early production/food policies to snowball expansion while keeping the starting Warr"
+        },
+        {
+          "turn": 2,
+          "focus": "SCIENCE",
+          "posture": "EXPAND",
+          "reasoning": "Babylon should exploit Eurekas by training a Builder early, then expand aggressively once the capital grows. Keep research on Mining and focus on science while maintaining a small "
+        },
+        {
+          "turn": 6,
+          "focus": "SCIENCE",
+          "posture": "EXPAND",
+          "reasoning": "Babylon needs early infrastructure and expansion, with builders critical for Eurekas and tile improvements. Continue the current builder, maintain early growth policies, and push t"
+        },
+        {
+          "turn": 12,
+          "focus": "SCIENCE",
+          "posture": "EXPAND",
+          "reasoning": "Babylon can snowball through Eurekas and rapid expansion; at Pop 1 with only two units, begin a Settler while continuing early civics and keeping defensive production options open."
+        },
+        {
+          "turn": 18,
+          "focus": "SCIENCE",
+          "posture": "EXPAND",
+          "reasoning": "Babylon must expand immediately and leverage Eurekas; keep the Settler production going while improving production and faith/gold with early policies."
+        }
+      ]
+    },
+    {
+      "contender": "DeepSeek-V4.1-Flash",
+      "model": "deepseek-flash",
+      "seed": 1002,
+      "turns_played": 150,
+      "won": true,
+      "victory_type": "SCORE",
+      "winner": 0,
+      "rank": 1,
+      "my_score": 291,
+      "score_diff_vs_top_rival": 115,
+      "cities": 6,
+      "population": 25,
+      "techs": 20,
+      "civics": 14,
+      "eurekas": 7,
+      "science": 33.8,
+      "military_strength": 160,
+      "suzerain_of": 0,
+      "zombies_killed": 4,
+      "llm_calls": 30,
+      "llm_errors": 0,
+      "valid_json_pct": 80.0,
+      "actions_attempted": 162,
+      "avg_latency_ms": 25020.8,
+      "action_success_pct": 91.4,
+      "prompt_tokens": 93488,
+      "completion_tokens": 154543,
+      "elapsed_sec": 758.26,
+      "sample_plans": [
+        {
+          "turn": 1,
+          "focus": "SCIENCE",
+          "posture": "EXPAND",
+          "reasoning": "Turn 1 opening: settle the capital immediately, work toward Mining and Code of Laws (Babylon gets full techs from Eurekas, so cheap boosts like mines/builders matter), and expand f"
+        },
+        {
+          "turn": 2,
+          "focus": "SCIENCE",
+          "posture": "EXPAND",
+          "reasoning": "Expand early as Babylon while keeping the capital productive; start a Settler and continue basic research/policies."
+        },
+        {
+          "turn": 6,
+          "focus": "SCIENCE",
+          "posture": "EXPAND",
+          "reasoning": "Continue settler production for early expansion; keep Mining research for an achievable warrior eureka and retain growth-oriented policies in Chiefdom."
+        },
+        {
+          "turn": 12,
+          "focus": "SCIENCE",
+          "posture": "EXPAND",
+          "reasoning": "Babylon needs early expansion and Eureka-driven science; keep the settler queued, prioritize Pottery toward Writing/Campus, and maintain growth policies while expanding."
+        },
+        {
+          "turn": 18,
+          "focus": "SCIENCE",
+          "posture": "EXPAND",
+          "reasoning": "Still at one city on Turn 18, so rush a Settler while buying a Monument and keeping Discipline to survive nearby hostiles; Babylon should target Mining for production infrastructur"
+        }
+      ]
+    },
+    {
+      "contender": "DeepSeek-V4.1-Flash",
+      "model": "deepseek-flash",
+      "seed": 1003,
+      "turns_played": 150,
+      "won": true,
+      "victory_type": "SCORE",
+      "winner": 0,
+      "rank": 1,
+      "my_score": 204,
+      "score_diff_vs_top_rival": 24,
+      "cities": 3,
+      "population": 15,
+      "techs": 19,
+      "civics": 12,
+      "eurekas": 7,
+      "science": 16.8,
+      "military_strength": 120,
+      "suzerain_of": 0,
+      "zombies_killed": 0,
+      "llm_calls": 28,
+      "llm_errors": 0,
+      "valid_json_pct": 50.0,
+      "actions_attempted": 75,
+      "avg_latency_ms": 31749.7,
+      "action_success_pct": 98.7,
+      "prompt_tokens": 82275,
+      "completion_tokens": 178640,
+      "elapsed_sec": 890.58,
+      "sample_plans": [
+        {
+          "turn": 2,
+          "focus": "SCIENCE",
+          "posture": "EXPAND",
+          "reasoning": "Babylon needs rapid expansion and early production; start a Settler while researching Mining for production and Eureka progress, and adopt available growth/production policies."
+        },
+        {
+          "turn": 12,
+          "focus": "SCIENCE",
+          "posture": "EXPAND",
+          "reasoning": "Turn 12 Babylon needs to expand fast: keep the Settler rolling with Collectivism/Automated Workforce boosts, grab Divine Spark pantheon for science Great Scientists, and research M"
+        },
+        {
+          "turn": 18,
+          "focus": "SCIENCE",
+          "posture": "EXPAND",
+          "reasoning": "Found the second city with the existing Settler and pivot the capital to a Builder so we can improve tiles and hit Babylon's Eurekas (Farm -> Pottery -> Writing/Campus). Urban Plan"
+        },
+        {
+          "turn": 21,
+          "focus": "SCIENCE",
+          "posture": "DEFEND",
+          "reasoning": "Babylon's science snowball depends on Eurekas, so keep C1 on its Builder while the new pop-1 city trains a defensive Warrior; research Mining for chops/mines and keep Urban Plannin"
+        },
+        {
+          "turn": 30,
+          "focus": "SCIENCE",
+          "posture": "EXPAND",
+          "reasoning": "Babylon's -50% science means Pottery→Writing/Campus and Craftsmanship builders are the priority; with only 2 cities and 2 units, expand with a settler, improve tiles with a builder"
+        }
+      ]
+    },
+    {
+      "contender": "DeepSeek-V4.1-Flash",
+      "model": "deepseek-flash",
+      "seed": 1004,
+      "turns_played": 150,
+      "won": false,
+      "victory_type": "SCORE",
+      "winner": 2,
+      "rank": 3,
+      "my_score": 150,
+      "score_diff_vs_top_rival": -86,
+      "cities": 2,
+      "population": 10,
+      "techs": 17,
+      "civics": 10,
+      "eurekas": 5,
+      "science": 11.4,
+      "military_strength": 105,
+      "suzerain_of": 1,
+      "zombies_killed": 3,
+      "llm_calls": 30,
+      "llm_errors": 0,
+      "valid_json_pct": 66.7,
+      "actions_attempted": 104,
+      "avg_latency_ms": 27384.9,
+      "action_success_pct": 93.3,
+      "prompt_tokens": 82615,
+      "completion_tokens": 162715,
+      "elapsed_sec": 823.37,
+      "sample_plans": [
+        {
+          "turn": 1,
+          "focus": "SCIENCE",
+          "posture": "EXPAND",
+          "reasoning": "Turn 1 as Babylon: found the capital immediately, expand rapidly, and lean into Eureka-driven science snowballing while keeping a small defensive force. Research Mining (already un"
+        },
+        {
+          "turn": 2,
+          "focus": "SCIENCE",
+          "posture": "EXPAND",
+          "reasoning": "Babylon science victory: start a Builder to improve the capital and trigger Pottery's eureka (Farm), then expand; keep current government and policies while researching Pottery and"
+        },
+        {
+          "turn": 6,
+          "focus": "SCIENCE",
+          "posture": "EXPAND",
+          "reasoning": "Babylon's science is halved, so aim for cheap Eurekas: tech Mining (then Bronze Working via barbarian kills) while the Builder improves resources for boosts. Keep Chiefdom with pro"
+        },
+        {
+          "turn": 12,
+          "focus": "SCIENCE",
+          "posture": "EXPAND",
+          "reasoning": "Turn 12 with only one city and no rivals met, Babylon must expand before barbarian clans scale. Queue a Settler in the capital while keeping the builder improving tiles, and contin"
+        },
+        {
+          "turn": 18,
+          "focus": "SCIENCE",
+          "posture": "EXPAND",
+          "reasoning": "Only one city at Turn 18, so prioritize expansion with a Settler while keeping Babylon's Builder/mine production bonuses. Continue early tech/civic progression toward Mining and Cr"
+        }
+      ]
+    },
+    {
+      "contender": "DeepSeek-V4.1-Flash",
+      "model": "deepseek-flash",
+      "seed": 1005,
+      "turns_played": 150,
+      "won": false,
+      "victory_type": "SCORE",
+      "winner": 3,
+      "rank": 2,
+      "my_score": 279,
+      "score_diff_vs_top_rival": -73,
+      "cities": 5,
+      "population": 28,
+      "techs": 21,
+      "civics": 15,
+      "eurekas": 7,
+      "science": 26.5,
+      "military_strength": 125,
+      "suzerain_of": 0,
+      "zombies_killed": 5,
+      "llm_calls": 29,
+      "llm_errors": 0,
+      "valid_json_pct": 48.3,
+      "actions_attempted": 91,
+      "avg_latency_ms": 30828.1,
+      "action_success_pct": 89.0,
+      "prompt_tokens": 89366,
+      "completion_tokens": 176076,
+      "elapsed_sec": 895.83,
+      "sample_plans": [
+        {
+          "turn": 2,
+          "focus": "SCIENCE",
+          "posture": "EXPAND",
+          "reasoning": "Found Babylon's capital on Turn 1; now prioritize early growth and Eureka generation with a Builder, research Pottery for a Farm boost, and adopt production-oriented policies while"
+        },
+        {
+          "turn": 6,
+          "focus": "SCIENCE",
+          "posture": "EXPAND",
+          "reasoning": "Babylon converts Eurekas into full techs, so immediately pursue Pottery (boost by building a Farm) while finishing the Builder and expanding. Keep military posture focused on expan"
+        },
+        {
+          "turn": 12,
+          "focus": "SCIENCE",
+          "posture": "EXPAND",
+          "reasoning": "Babylon needs early defense before expanding; train a Warrior while finishing Pottery toward Writing/Campus, keeping current policies and Chiefdom."
+        },
+        {
+          "turn": 18,
+          "focus": "SCIENCE",
+          "posture": "EXPAND",
+          "reasoning": "Babylon's Eureka synergy favors early Campus and expansion; train a settler and research Writing while starting Foreign Trade for trade routes."
+        },
+        {
+          "turn": 24,
+          "focus": "SCIENCE",
+          "posture": "EXPAND",
+          "reasoning": "Babylon must expand immediately and use gold rather than hoard it; keep the settler underway, purchase a scout for exploration/eurekas, and continue Writing and Foreign Trade. Keep"
+        }
+      ]
+    }
+  ]
+}

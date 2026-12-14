@@ -33,9 +33,13 @@ civ6-headless/
 ├── python/civ6_headless/
 │   ├── __init__.py            # Pythonic 封装接口
 │   ├── analytics.py           # 自定义 Agent 回调、Markdown/JSON/CSV 战报导出
-│   └── cli.py                 # 命令行工具（parity / benchmark / play 纯文字对战）
+│   ├── cli.py                 # 命令行工具（parity / benchmark / play 纯文字对战）
+│   └── llm_arena.py           # 控制变量 LLM 对战评测框架（OpenAI 兼容 / Gemini SDK）
+├── benchmarks/
+│   └── deepseek_v4_1_flash_1214/  # DeepSeek-V4.1-Flash-1017 vs 1214 同种子复测完整报告与原始 JSON
 ├── scripts/
-│   └── firetuner_diff_check.py # SQLite 数据表与核心规则公式自动化对拍校验
+│   ├── firetuner_diff_check.py            # SQLite 数据表与核心规则公式自动化对拍校验
+│   └── render_deepseek_comparison_chart.py # DeepSeek 版本对比信息图渲染脚本
 └── tests/
     └── test_engine.py         # Pytest 全链路集成测试（Phase 1+2+3）
 ```
@@ -102,6 +106,22 @@ print(result["victory"], result["metrics"])
   - **垄断与公司模式（Monopolies & Corporations）**：28 种行业（`ResourceIndustries`）与 28 种公司（`ResourceCorporations`）、产品槽位与全球 `>=60%` 奢侈品垄断金币/旅游倍率。
   - **丧尸防御模式（Zombie Defense）**：`UNIT_MODE_ZOMBIE` 官方公式 `20 + floor(deaths * 0.5)` 与对 AI `-5` 战力修正、战斗死亡墓地复活队列、古代/现代防御陷阱、黑暗信号/超度亡灵项目与攻破无城墙非首都城市自动夷平。
   - **性能与校验**：32 局神级全模式并行推演（`6,380` 回合）耗时 `30.2 s`，实测 **`211.0 turns/sec`**；`pytest` **8/8** 通过，`scripts/firetuner_diff_check.py` **14/14** 通过。
+
+---
+
+## LLM Arena 实测：DeepSeek-V4.1-Flash-1017 vs 1214 同种子复测
+
+在完全一致的 5 组共享地图种子（`[1001–1005]`）、`150` 回合王子对称开局、Phase 1–3 全模式与相同无状态 Prompt / 战术执行器下，对 DeepSeek 官方 2026-12-14 发布的 **`DeepSeek-V4.1-Flash-1214`** 与前代 **`1017`** 进行了严格控制变量复测：
+
+| 版本 / 对照模型 | 胜率 | 均排 | 均分 | 相对 #1 AI | 均科技 | 均科研/t | 单次延迟 |
+| :--- | ---: | :---: | ---: | ---: | ---: | ---: | ---: |
+| **BuiltIn-Gemini-Pro** (`builtin:pro`) | **60.0%** | #1.40 | **275.8** | +25.4 | 23.8 | 36.1 | 77.1 s |
+| **BuiltIn-Gemini-Flash** (`builtin:flash`) | **60.0%** | #2.00 | **253.0** | +20.0 | 21.2 | 25.3 | 16.1 s |
+| **DeepSeek-V4.1-Flash-1214** (`deepseek-flash`) | **60.0%** | **#1.60** | **241.0** | **+8.8** | **19.6** | **23.2** | **28.9 s** |
+| DeepSeek-V4.1-Flash-1017 (`deepseek-flash`) | 60.0% | #1.60 | 219.2 | -4.0 | 17.4 | 14.6 | 34.3 s |
+| **Rust-AI-Baseline** (`rust-heuristic`) | 20.0% | #1.80 | 212.6 | -2.2 | 16.4 | 16.7 | — |
+
+👉 完整逐局对比、原始遥测 JSON、图表与复现命令见：[**`benchmarks/deepseek_v4_1_flash_1214/README.md`**](benchmarks/deepseek_v4_1_flash_1214/README.md)
 
 ---
 
